@@ -1,0 +1,61 @@
+.input-wrapper {
+  display: flex;
+  gap: 1rem;
+}
+
+.todo-input-field {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid #a8c9ff; /* light blue border */
+  outline: none;
+  font-size: 15px;
+  transition: 0.25s;
+  background: rgba(20, 35, 60, 0.45);
+  backdrop-filter: blur(6px);
+  color: #fff;
+}
+
+.todo-input-field::placeholder {
+  color: white;
+  opacity: 0.9;
+}
+
+.todo-input-field:focus {
+  border-color: #4a90e2; /* blue accent */
+  box-shadow: 0 0 6px rgba(74, 144, 226, 0.4); /* blue glow */
+}
+
+/* Blue Add Button */
+.todo-add-btn {
+  width: 50px;
+  height: 50px;
+  padding: 1rem;
+  border: none;
+  background: linear-gradient(135deg, #4a90e2, #367dd9); /* blue gradient */
+  color: white;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.25s;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.todo-add-btn:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 14px rgba(74, 144, 226, 0.35); /* blue shadow */
+}
+
+@media (max-width: 480px) {
+  .input-wrapper {
+    flex-direction: column;
+  }
+
+  .todo-add-btn {
+    width: 100%;
+  }
+
+  .todo-add-btn::after {
+    content: " Add Task";
+  }
+}

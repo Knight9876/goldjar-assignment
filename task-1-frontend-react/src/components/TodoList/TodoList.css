@@ -1,0 +1,30 @@
+.todo-list {
+  margin-top: 15px;
+  height: 65dvh;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+.todo-empty {
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 65dvh;
+  font-size: 1.4rem;
+  padding-top: 20px;
+  opacity: 0.8;
+}
+
+.todo-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.todo-list::-webkit-scrollbar-thumb {
+  background: #6675ff;
+  border-radius: 4px;
+}
+
+.todo-list::-webkit-scrollbar-thumb:hover {
+  background: #5463e6;
+}

@@ -1,0 +1,104 @@
+.todo-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: rgba(55, 99, 175, 0.45);
+  border: 1px solid rgba(120, 170, 255, 0.25);
+  margin-top: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+  transition: 0.25s ease;
+  color: white;
+}
+
+.todo-item span {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.todo-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+.todo-item.completed span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Edit mode input */
+.todo-edit-input {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #a8c9ff; /* light blue border */
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s;
+  background: rgba(20, 35, 60, 0.45);
+  backdrop-filter: blur(6px);
+  color: #fff;
+  margin-right: 1rem;
+}
+
+.todo-edit-input:focus {
+  border-color: #4a90e2; /* blue */
+  box-shadow: 0 0 6px rgba(74, 144, 226, 0.4);
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  align-self: flex-end;
+  margin-top: 1rem;
+}
+
+.actions button {
+  width: auto;
+  padding: 8px 10px;
+  border-radius: 8px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+/* Edit button */
+.actions .edit {
+  background: #4a90e2; /* blue accent */
+  color: white;
+}
+
+/* Save button */
+.actions .save {
+  background: #4caf50;
+  color: white;
+}
+
+/* Cancel */
+.actions .cancel {
+  background: #999;
+  color: white;
+}
+
+.toggle-btn.complete {
+  background: #4caf50;
+}
+
+.toggle-btn.undo {
+  background: #888;
+}
+
+.actions button.delete {
+  background: #ff4b4b;
+}
+
+.actions button:hover {
+  transform: scale(1.05);
+}
